@@ -7,7 +7,7 @@ Go · Rust · TypeScript · PostgreSQL &nbsp;·&nbsp; Cape Town, UTC+2
 
 [Portfolio](https://www.nyashahama.xyz) · [CV](https://www.nyashahama.xyz/nyasha_hama_cv.pdf) · [LinkedIn](https://www.linkedin.com/in/nyasha-hama-5b1312229/) · [Email](mailto:nyashahama5@gmail.com)
 
-By day I'm a full-stack engineer at TandoBS, shipping customer portals, checkout and billing in React, C# and PostgreSQL. Outside it I've taken two products from idea to live site, and I've had fixes merged into [Turso](https://github.com/tursodatabase/turso) and [CrossHair](https://github.com/pschanely/CrossHair).
+By day I'm a full-stack engineer, shipping customer portals, checkout and billing in React, C# and PostgreSQL. Outside it I've taken products from an idea to live site, and I've had fixes merged into [Turso](https://github.com/tursodatabase/turso) and [CrossHair](https://github.com/pschanely/CrossHair).
 
 ## Two products I built end to end
 
